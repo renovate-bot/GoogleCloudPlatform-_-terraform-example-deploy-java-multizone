@@ -2,11 +2,11 @@ module github.com/HSA-Integration/Migrate-Legacy-Java-App-GCE-Basic/infra/test/i
 
 go 1.22.0
 
-toolchain go1.22.8
+toolchain go1.26.12
 
 require (
-	github.com/GoogleCloudPlatform/cloud-foundation-toolkit/infra/blueprint-test v0.16.2
-	github.com/stretchr/testify v1.9.0
+	github.com/GoogleCloudPlatform/cloud-foundation-toolkit/infra/blueprint-test v0.18.1
+	github.com/stretchr/testify v1.12.1
 )
 
 require (
